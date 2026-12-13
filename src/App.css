@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: violet;
+    color: white;
+}
+
+nav div {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+section h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 12px 30px;
+    background-color: rebeccapurple;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover{
+
+  background-color: slateblue;
+  color: black;
+
+
+}
+
+footer {
+    text-align: center;
+    background-color: navajowhite;
+    color: blue;
+    padding: 20px;
+}
